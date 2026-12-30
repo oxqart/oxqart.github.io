@@ -1,0 +1,105 @@
+/* Portfolio chrome only; product UIs inside artworks keep their own design systems. */
+:root{--comment-pin-accent:#c6f238;--comment-pin-halo:#c6f23855;--comment-pin-glow:#c6f23870;--company-mark-opacity:.64}
+.admin-note-marker[data-admin-note]{cursor:pointer!important;overflow:visible}
+.admin-note-marker[data-admin-note]>span{position:relative;isolation:isolate;background:var(--comment-pin-accent)!important;box-shadow:0 2px 8px #17201d38;transition:box-shadow .18s ease}
+.admin-note-marker[data-admin-note]>span::before{content:'';position:absolute;z-index:-1;inset:-5px;border:2px solid var(--comment-pin-accent);border-radius:50% 50% 50% 0;background:radial-gradient(ellipse,var(--comment-pin-halo),transparent 70%);box-shadow:0 0 0 1px #fff9,0 0 12px var(--comment-pin-glow);pointer-events:none;opacity:0;animation:none!important}
+.admin-note-marker[data-comment-visible="true"]>span::before{animation:portfolio-comment-pulse 2.4s ease-out infinite!important}
+.admin-note-marker[data-admin-note]:is(:hover,:focus-visible)>span{box-shadow:0 0 0 3px #fff,0 0 0 5px var(--blue),0 3px 12px #17201d40}
+.admin-note-marker[data-admin-note][aria-expanded="true"]>span::before{animation:none!important;opacity:0}
+@keyframes portfolio-comment-pulse{0%,8%{transform:scale(.95);opacity:.95}70%,100%{transform:scale(1.72);opacity:0}}
+@media(prefers-reduced-motion:reduce){html .admin-note-marker[data-admin-note]>span::before{animation:none!important;transform:none;opacity:.35}html .admin-note-marker[aria-expanded="true"]>span::before{opacity:0}}
+/* Same subdued brand treatment as the existing company strip; optical size, not equal boxes. */
+.company-list img,.job-brands img{filter:grayscale(1);opacity:var(--company-mark-opacity)}
+.job-brands{gap:8px 12px;margin-top:0;min-height:0;padding-bottom:0;align-items:center}
+.job-brands img{height:20px;max-height:24px;max-width:116px;object-fit:contain}
+.job-brands .brand-brusnika{height:18px;max-width:116px}.job-brands .brand-kontur{height:20px;max-width:84px}.job-brands .brand-gorizont{height:21px;max-width:69px}.job-brands .brand-yandex360{height:20px;max-width:112px}.job-brands .brand-skypro{height:17px;max-width:108px}.job-brands .brand-helper{height:18px;max-width:48px}.job-brands .brand-talisman{height:22px;max-width:103px}.job-brands .brand-quex{width:22px;height:22px;filter:grayscale(1) contrast(3)}.job-brands .brand-samolet{height:19px;max-width:98px}
+/* All plain external links share one component; navigation and filled CTAs are separate roles. */
+.portfolio-text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;max-width:100%;padding:0;color:var(--ink);font:inherit;text-decoration:none;border:0;background:transparent}
+.social-links .portfolio-text-link>.ui-icon{flex:none;width:18px;height:18px;margin:0;stroke-width:1.5}
+.portfolio-text-link:is(:hover,:focus-visible){color:var(--blue);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.portfolio-text-link:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:var(--radius-action)}
+.foot>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 32px;min-width:0}
+.foot .footer-copyright{margin:0;font:12px/18px var(--mono);color:var(--muted);white-space:nowrap}
+/* Outer media frames are sharp. Internal product corners are not portfolio tokens. */
+.case-row .boost-cover-extended,.case-row .slot,.case-row .thumb,.landing-preview,.alfa-concept-visual,.concept-media,.live-preview{border-radius:var(--radius-frame)}
+/* The result plaque is the shared blue callout, including concept evaluations. */
+#concepts .concept-outcome{position:relative;margin-top:24px;padding:20px;border:1px solid var(--blue);border-radius:var(--radius-frame);background:#f8fbff;display:grid;gap:12px;color:var(--ink);font:400 15px/24px var(--sans)}
+#concepts .concept-outcome>h3{font:500 14px/20px var(--sans);margin:0}
+#concepts .concept-outcome-rank{gap:6px}#concepts .concept-outcome-rank>strong{font:500 20px/25px var(--sans);letter-spacing:-.3px}
+#concepts .concept-outcome-rank>span,#concepts .concept-outcome-note{color:var(--muted)}
+/* Preview labels use the same action typography, radius and visual height as Demo. */
+#alfa .landing-preview .landing-preview-label,#alfa .landing-preview:hover .landing-preview-label{display:inline-flex;align-items:center;gap:8px;inset:auto 16px 16px auto;min-height:var(--action-height);padding:var(--action-padding-y) 14px;border:0;border-radius:var(--radius-action);background:#fffffff2;color:var(--ink);font:400 14px/20px var(--sans);box-shadow:0 1px 3px #0001;transform:none;backdrop-filter:none}
+#alfa .landing-preview .landing-preview-label>.ui-icon{width:18px;height:18px}
+#alfa .landing-preview:hover .landing-preview-label{color:var(--blue);background:#fff}
+@media(max-width:760px){.job-brands{margin-top:0;gap:8px 12px}.foot>div{align-items:flex-start;flex-direction:column;gap:16px}.foot .social-links{gap:20px}.concept-outcome{padding:16px}#alfa .landing-preview .landing-preview-label{right:12px;bottom:12px}}
+.admin-note-marker[data-admin-note]{--comment-art-scale:1}.ap-canvas .admin-note-marker[data-admin-note]{--comment-art-scale:var(--admin-art-scale,1)}
+.admin-note-marker[data-admin-note]>span::before{inset:calc(-5px / var(--comment-art-scale));border-width:calc(2px / var(--comment-art-scale))}
+.source-figure .admin-viewport{height:var(--case-preview-height,360px)!important;aspect-ratio:auto!important}
+.admin-viewport .ap-canvas.source-canvas{padding:0;background:transparent;border-radius:0}
+.source-artwork{display:block;width:100%;height:100%;object-fit:contain}.source-artwork.pixel-artwork{image-rendering:pixelated}
+.source-note-target{position:absolute;display:block;pointer-events:none}
+.project-gallery-stage>.admin-viewport{background:var(--soft)!important}.project-gallery-cover{object-fit:contain}
+
+#concepts .concept-outcome .outcome-facts{display:grid;gap:8px;margin:0;font:400 15px/24px var(--sans)}
+#concepts .concept-outcome .outcome-facts>div{display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;margin:0}
+#concepts .concept-outcome .outcome-facts dt{color:var(--muted);font:inherit;margin:0}#concepts .concept-outcome .outcome-facts dd{font:inherit;margin:0;color:var(--ink)}
+.admin-viewport .ap-canvas.source-canvas{min-width:0!important;min-height:0!important;max-width:none;overflow:visible}
+
+/* Each source-led gallery keeps its own stable proportion; game art reaches the frame edges. */
+#game-level-art .admin-viewport,#game-menu-art .admin-viewport{height:auto!important;aspect-ratio:16/9!important;--admin-art-inset:0!important}
+.admin-viewport:has(>.game-original-scene){--admin-art-inset:0!important;background:#8cdef0}
+.game-original-scene .game-original-artwork{image-rendering:auto}
+.game-original-light{position:absolute;display:block;overflow:hidden;pointer-events:none;animation:game-original-bonus-light 2.9s ease-in-out var(--light-delay) infinite;animation-play-state:paused;transform:none;filter:brightness(1)}
+.game-original-light>img{position:absolute;max-width:none;image-rendering:auto}
+.game-original-scene.is-playing .game-original-light{animation-play-state:running}
+.game-original-light.game-menu-invite{animation-duration:4s}
+@keyframes game-original-bonus-light{0%,25%,100%{filter:brightness(1)}48%,57%{filter:brightness(1.85) drop-shadow(0 0 2px #ff69c4)}}
+#concepts .maps-gallery-slide .zoom-image>img[data-gallery-safe-crop]{object-fit:cover;object-position:50% 50%}
+@media(prefers-reduced-motion:reduce){.game-original-light{animation:none!important;filter:none}}
+
+/* Full landing previews keep their visual canvas when opening an HTML demo. */
+#landing-game .game-landing-preview{position:relative;display:block;width:100%;height:auto;aspect-ratio:16/10;min-height:0;padding:0;overflow:hidden}
+#landing-game .game-landing-preview>.landing-cover-game{position:absolute;inset:0;height:100%;width:100%}
+
+/* One neutral logo ink across original marks; no opacity or per-brand contrast variations. */
+.company-list img,.job-brands img,.job-brands .brand-quex{filter:url(#portfolio-logo-gray);opacity:1}
+#home .more{border:0;padding-top:0}
+#home .more::before,#home .more::after{content:none;border:0}
+#home .brusnika-pending{min-height:180px}
+@media(max-width:760px){#home .brusnika-pending{min-height:140px}}
+
+/* Quex has a baked lime field; neutralize that field to white while keeping the same #666 ink. */
+.job-brands .brand-quex{filter:url(#portfolio-logo-gray-knockout)}
+
+#home .case-row.brusnika-pending{border:0;background:transparent}
+
+/* Honest cover placeholder, using the same preview slot as finished cases. */
+#home .brusnika-cover-placeholder{position:relative;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#f3f3f1;background-image:linear-gradient(#17191c04 1px,transparent 1px),linear-gradient(90deg,#17191c04 1px,transparent 1px);background-size:32px 32px;border:1px solid var(--line);border-radius:var(--radius-frame)}
+#home .brusnika-cover-placeholder>img{width:58%;height:auto;object-fit:contain;opacity:.55}
+#home .brusnika-cover-placeholder>span{position:absolute;bottom:20px;left:24px;right:24px;text-align:center;font:12px/18px var(--sans);color:var(--muted)}
+#home .brusnika-pending .name{text-decoration:none}
+
+/* Problem annotations use the before-state red, including the shared pulse. */
+.admin-note-marker[data-note-tone="problem"]{--comment-pin-accent:var(--comment-before,#ff625d);--comment-pin-halo:#ff625d55;--comment-pin-glow:#ff625d70}
+.game-sprite-cell{position:absolute;display:block;pointer-events:none;image-rendering:pixelated}
+.game-sprite-stack{position:absolute;display:flex;align-items:center;justify-content:center}
+.game-sprite-stack>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;max-width:none}
+.game-sprite-cell.sprite-coin img{width:auto;max-width:100%;height:100%;left:50%;transform:translateX(-50%)}
+.game-scene-timer{position:absolute;left:8px;top:7px;width:27px;height:10px;background-size:384px 216px;background-position:-8px -7px;color:#050b10;font:6px/10px monospace;font-weight:700;letter-spacing:-.2px}
+#game-park-art .admin-viewport{aspect-ratio:16/9!important;--admin-art-inset:0!important}
+.game-park-ground{position:absolute;left:0;right:0;top:184.3047px;height:32px;background:#8f8d88 url(game-sprites/park-platform.svg) left top/30.8053px 12.3219px repeat-x;image-rendering:pixelated}
+.game-original-platform{position:absolute;image-rendering:pixelated;max-width:none}
+
+/* Source-authored sprite frames share a fixed baseline and native pixel geometry. */
+.game-sprite-cell.sprite-coin img{height:100%;width:auto;max-width:none;object-fit:fill}
+.sprite-idle-eyes .game-sprite-stack{clip-path:inset(30.769% 20% 65.384% 45%)}
+.sprite-extern>img{width:100%;height:100%;image-rendering:pixelated;filter:drop-shadow(0 0 3px #ffdc42) drop-shadow(0 0 6px #ff9c24);animation:game-bonus-glow 1.8s ease-in-out infinite;animation-play-state:paused}
+.sprite-folder>img{animation:game-folder-bob 1.6s ease-in-out infinite;animation-play-state:paused;image-rendering:pixelated}
+.game-original-scene.is-playing :is(.sprite-extern,.sprite-folder)>img{animation-play-state:running}
+@keyframes game-bonus-glow{0%,100%{filter:drop-shadow(0 0 2px #ffdc42) drop-shadow(0 0 4px #ff9c24)}50%{filter:drop-shadow(0 0 4px #fff195) drop-shadow(0 0 9px #ffb428)}}
+@keyframes game-folder-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@media(prefers-reduced-motion:reduce){.sprite-extern>img,.sprite-folder>img{animation:none!important}}
+
+.sprite-idle-eyes{background:none!important}
+
+.game-park-scene>.game-original-artwork{image-rendering:pixelated}

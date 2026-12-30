@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Гарантийные письма — Контур.Страхование</title>
+  <link rel="stylesheet" href="guarantee-letters.css?v=20261228-3">
+  <link rel="stylesheet" href="../demo-chrome.css?v=20261028-1">
+<script src="../typography.js?v=20261029-2" defer></script>
+</head>
+<body>
+  <div class="demo-tools" aria-label="Управление прототипом">
+    <span class="demo-label">Гарантийные письма</span>
+    <label>Смотреть как <select id="demo-role"><option value="insurer">Страховая</option><option value="clinic">Клиника</option></select></label>
+    <label>Сценарий <select id="demo-scenario"><option value="normal">Без ошибок</option><option value="network">Обрыв при отправке</option><option value="revoked">Отозванная МЧД</option></select></label>
+    <button class="text-button" id="reset-demo">Начать заново</button>
+    <button class="icon-button demo-close" id="close-demo" type="button" data-action="close-demo" aria-label="Закрыть демо"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Главное меню">
+      <a class="brand" href="#inbox" aria-label="Контур.Страхование — входящие"><img src="letters-assets/231-118493-imgLogoMedi24.svg" width="193" height="24" alt="Контур.Страхование"></a>
+      <button class="button new-message" data-action="new" aria-label="Новое сообщение"><span aria-hidden="true">+</span> Новое сообщение</button>
+      <nav id="main-navigation"></nav>
+      <div class="sidebar-bottom" id="organization"></div>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <aside id="service-sidepage" class="service-sidepage" aria-labelledby="service-sidepage-title" hidden></aside>
+  <dialog id="flow-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+  <script src="guarantee-letters.js?v=20261228-1"></script>
+</body>
+</html>

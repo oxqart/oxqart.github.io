@@ -1,0 +1,27 @@
+/* Decorative UI motion stays aligned to the original artwork's coordinate system. */
+.ui-preview-light{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none;overflow:hidden}
+.ui-preview-light>svg{display:block;width:100%;height:100%}
+.ui-preview-light :is(.dirtt-glint-band,.maps-route-sweep,.maps-route-confirm,.maps-start-glint){animation-play-state:paused}
+.zoom-image.is-preview-running .ui-preview-light :is(.dirtt-glint-band,.maps-route-sweep,.maps-route-confirm,.maps-start-glint){animation-play-state:running}
+
+/* Same 1.025 overscan and float as the photograph; the glint touches glass only. */
+[data-dirtt-preview].is-floating:not([data-fullscreen]) .dirtt-screen-light{animation:concept-dirtt-breathe 7s ease-in-out infinite;transform-origin:center}
+.dirtt-glint-band{animation:dirtt-glass-glint 7.5s ease-in-out infinite;opacity:0;transform-origin:800px 600px}
+@keyframes dirtt-glass-glint{
+  0%,3%{transform:translateX(-900px) rotate(25deg);opacity:0}
+  5%{opacity:.7}
+  15%{transform:translateX(900px) rotate(25deg);opacity:.7}
+  17%,100%{transform:translateX(900px) rotate(25deg);opacity:0}
+}
+
+/* A light travels along the existing blue route; screen and photography stay still. */
+.maps-route-sweep{animation:maps-route-sweep 7s ease-in-out infinite;opacity:0}
+.maps-route-confirm{animation:maps-route-confirm 7s ease-in-out infinite;opacity:0;transform-origin:1050px 391px}
+.maps-start-glint{animation:maps-start-glint 7s ease-in-out infinite;opacity:0}
+@keyframes maps-route-sweep{0%,4%{transform:translateY(-360px);opacity:0}8%{opacity:1}39%{transform:translateY(390px);opacity:1}44%,100%{transform:translateY(390px);opacity:0}}
+@keyframes maps-route-confirm{0%,3%{transform:scale(1);opacity:0}10%,18%{transform:scale(1.025);opacity:.8}28%,100%{transform:scale(1.08);opacity:0}}
+@keyframes maps-start-glint{0%,42%{transform:translateX(0);opacity:0}44%{opacity:.75}56%{transform:translateX(450px);opacity:.75}58%,100%{transform:translateX(450px);opacity:0}}
+
+/* Enlarged gallery is the stable inspection view. */
+[data-fullscreen] .ui-preview-light{display:none}
+@media(prefers-reduced-motion:reduce){.ui-preview-light{display:none!important}}

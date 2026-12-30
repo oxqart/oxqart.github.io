@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34.3062" height="40.7662" viewBox="0 0 34.3062 40.7662" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 4">
+<path id="Vector 11" d="M0.816024 40.1882L8.94936 28.7058" stroke-width="2" stroke="#F0F6F3"/>
+<mask id="stroke0_0_71" fill="white">
+<path d="M34.3062 16.9843C34.3062 26.3645 26.8092 33.9686 17.5611 33.9686C8.31304 33.9686 0.816001 26.3645 0.816001 16.9843C0.816001 7.60414 8.31304 0 17.5611 0C26.8092 0 34.3062 7.60414 34.3062 16.9843Z"/>
+</mask>
+<path id="Ellipse 2" d="M34.3062 16.9843C34.3062 26.3645 26.8092 33.9686 17.5611 33.9686C8.31304 33.9686 0.816001 26.3645 0.816001 16.9843C0.816001 7.60414 8.31304 0 17.5611 0C26.8092 0 34.3062 7.60414 34.3062 16.9843Z" stroke-width="4" stroke="#F0F6F3" mask="url(#stroke0_0_71)"/>
+</g>
+</svg>

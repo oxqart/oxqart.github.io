@@ -1,0 +1,255 @@
+/* v15 landings: source artwork layout only. Shared header, rhythm, typography,
+   galleries and navigational states are inherited from portfolio-v15-system. */
+.portfolio-v15.portfolio-landings #alfa .case-top {padding:0;margin:0}
+.portfolio-v15.portfolio-landings #alfa .case-copy>.landing-project {
+  grid-template-columns:minmax(0,1fr);padding:var(--p-section-gap) 0 0;
+  margin:0;gap:var(--p-space-4);border:0;align-items:start
+}
+.portfolio-v15.portfolio-landings #alfa .case-copy>.landing-project:first-child {padding-top:0}
+.portfolio-v15.portfolio-landings #alfa .landing-project>* {
+  grid-column:1/-1;grid-row:auto;min-width:0
+}
+.portfolio-v15.portfolio-landings #alfa .landing-project-heading {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--p-space-2);margin:0}
+.portfolio-v15.portfolio-landings #alfa .landing-project-heading>* {grid-row:auto;grid-column:1;min-width:0}
+.portfolio-v15.portfolio-landings #alfa .landing-project-heading>.kicker {
+  font:var(--p-caption);letter-spacing:0;color:var(--p-muted);margin:0;text-transform:none
+}
+.portfolio-v15.portfolio-landings #alfa .landing-project-heading h2 {
+  font:var(--p-section);letter-spacing:var(--p-track-section);margin:0;max-width:none
+}
+.portfolio-v15.portfolio-landings #alfa .landing-project-heading>p:not(.kicker),
+.portfolio-v15.portfolio-landings #alfa .landing-variant-caption>p {
+  font:var(--p-body);color:var(--p-secondary);margin:0;max-width:60em;min-height:0
+}
+.portfolio-v15.portfolio-landings #alfa .landing-variant-caption {display:grid;gap:var(--p-space-2);padding-top:var(--p-space-1)}
+.portfolio-v15.portfolio-landings #alfa .landing-variant-caption h3 {
+  font:var(--p-subtitle);margin:0;letter-spacing:0
+}
+.portfolio-v15.portfolio-landings #alfa .gallery-toolbar.alfa-concept-controls {
+  display:flex;justify-content:space-between;align-items:center;margin:0;width:100%;gap:var(--p-space-2)
+}
+.portfolio-v15.portfolio-landings #alfa .alfa-concept-controls>span {
+  min-width:0;text-align:left;font:var(--p-caption);color:var(--p-muted);font-variant-numeric:tabular-nums
+}
+.portfolio-v15.portfolio-landings #alfa .landing-preview {
+  position:relative;width:100%;height:var(--p-hero-height);max-height:var(--p-hero-height);
+  min-height:0;aspect-ratio:auto;padding:0;overflow:hidden;border-radius:var(--p-radius-preview);border:0;
+  margin:0
+}
+.portfolio-v15.portfolio-landings #alfa .alfa-concept-visual {
+  display:grid;place-items:center;background:#000
+}
+.portfolio-v15.portfolio-landings #alfa .alfa-concept-visual:has(.alfa-concept-panel:not([hidden]) .af-live) {background:#fff}
+.portfolio-v15.portfolio-landings #alfa .alfa-concept-panel:not([hidden]) {
+  width:min(100%,calc(var(--p-hero-height) * 1192 / 765));max-width:100%;display:block
+}
+.portfolio-v15.portfolio-landings .alfa-motion .alfa-motion-stage,
+.portfolio-v15.portfolio-landings .af-live {border:0;border-radius:0}
+.portfolio-v15.portfolio-landings #alfa .alfa-motion .alfa-motion-stage {cursor:zoom-in}
+.portfolio-v15.portfolio-landings #alfa .af-live>[data-live-expand] {
+  position:absolute;inset:0;z-index:12;width:100%;height:100%;padding:0;border:0;border-radius:0;
+  background:transparent;cursor:zoom-in;box-shadow:none
+}
+.portfolio-v15.portfolio-landings #alfa .af-live>[data-live-expand]:is(:hover,:active) {background:transparent}
+.portfolio-v15.portfolio-landings .live-dialog-body .af-live [data-live-expand] {display:none}
+.portfolio-v15.portfolio-landings .alfa-animation-dialog .live-dialog-body>.alfa-motion {
+  max-width:100%;width:min(1192px,calc((100dvh - 112px)*1016/652));flex:none
+}
+.portfolio-v15.portfolio-landings .alfa-animation-dialog .alfa-motion-stage {cursor:default}
+.portfolio-v15.portfolio-landings .live-dialog-head button {
+  display:grid;place-items:center;border-radius:var(--p-radius-control);color:var(--p-ink)
+}
+.portfolio-v15.portfolio-landings .live-dialog-head button:hover {background:var(--p-surface)}
+.portfolio-v15.portfolio-landings .live-dialog-head button .ui-icon {width:var(--p-icon);height:var(--p-icon)}
+/* Keep native Alfa typography inside the scaled product view. */
+.portfolio-v15.portfolio-landings .af-live .live-canvas .af-calculator>h3 {
+  font:600 25px/31px var(--sans);letter-spacing:-.035em;margin:0 0 4px;color:#141414
+}
+.portfolio-v15.portfolio-landings .af-live .live-canvas .af-potential-copy h3 {
+  font:600 49px/1.04 var(--sans);letter-spacing:-.035em;margin:0 0 24px;color:#141414
+}
+.portfolio-v15.portfolio-landings .af-live .live-canvas .af-dashboard-copy h3 {margin:0 0 28px}
+.portfolio-v15.portfolio-landings #landing-game .game-landing-preview>.landing-cover-game {
+  padding:var(--p-space-4) var(--p-space-6);gap:var(--p-space-4)
+}
+.portfolio-v15.portfolio-landings #landing-game .game-scene {
+  width:min(calc(50% - var(--p-space-2)),calc(var(--p-hero-height) - var(--p-space-8)));
+  max-height:calc(var(--p-hero-height) - var(--p-space-8))
+}
+.portfolio-v15.portfolio-landings #landing-edo .landing-cover-edo {height:100%;aspect-ratio:auto}
+.portfolio-v15.portfolio-landings #landing-edo .landing-preview-label,
+.portfolio-v15.portfolio-landings #landing-game .landing-preview-label {display:none}
+.portfolio-v15.portfolio-landings #alfa button[data-demo] {cursor:zoom-in}
+.portfolio-v15.portfolio-landings .case-nav-thumbnail--landings-concepts {overflow:hidden;background:#17191c}
+.portfolio-v15.portfolio-landings .case-nav-thumbnail--landings-concepts>img {width:100%;height:100%;object-fit:cover;object-position:center}
+.portfolio-v15.portfolio-landings .demo-dialog.is-prototype[open] {
+  width:100vw;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0
+}
+.portfolio-v15.portfolio-landings .demo-dialog .demo-bar {
+  background:var(--p-white);color:var(--p-ink);border-bottom:1px solid var(--p-line)
+}
+.portfolio-v15.portfolio-landings .demo-dialog .demo-bar p {font:var(--p-body-medium);color:var(--p-ink)}
+.portfolio-v15.portfolio-landings .demo-dialog .demo-bar button[data-demo-close] {color:var(--p-ink);background:transparent}
+.portfolio-v15.portfolio-landings .demo-dialog .demo-bar button[data-demo-close]:hover {background:var(--p-surface)}
+@media(max-width:760px){
+  .portfolio-v15.portfolio-landings #alfa .landing-preview {height:auto;aspect-ratio:16/10}
+  .portfolio-v15.portfolio-landings #alfa .alfa-concept-panel:not([hidden]) {width:100%}
+}
+
+/* The fullscreen affordance is the entire preview; no visible overlay icon. */
+.portfolio-v15.portfolio-landings #alfa .af-live>[data-live-expand]::before,
+.portfolio-v15.portfolio-landings #alfa .af-live>[data-live-expand]::after {content:none}
+.portfolio-v15.portfolio-landings #alfa .af-live>[data-live-expand]>svg {display:none}
+/* Formatted currency input uses the same transparent numeric-field style. */
+.portfolio-v15.portfolio-landings .af-field :is([data-af-price],[data-af-down]) {border:0;border-bottom:1px solid transparent;background:transparent;color:#111;width:158px;max-width:none;padding:0;font:500 21px/28px var(--sans);text-align:right;appearance:textfield}
+.portfolio-v15.portfolio-landings .af-field :is([data-af-price],[data-af-down]):focus {border-bottom-color:#ff2018;outline:none}
+
+/* Complete source artboards always sit over an opaque outgoing frame.
+   Hover transforms the scene as a single unit, never its individual layers. */
+.portfolio-v15.portfolio-landings .alfa-scene-stack {
+  position:absolute;inset:0;display:block;isolation:isolate;transform-origin:center;
+  scale:1;transition:scale var(--p-motion)
+}
+.portfolio-v15.portfolio-landings .alfa-scene-stack>.alfa-scene-frame {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:fill;
+  opacity:0;z-index:0;transition:none;transform:none;scale:1
+}
+.portfolio-v15.portfolio-landings .alfa-scene-stack>.alfa-scene-frame.is-underlay {opacity:1;z-index:1}
+.portfolio-v15.portfolio-landings .alfa-scene-stack>.alfa-scene-frame.is-active {opacity:1;z-index:2;transition:opacity 620ms cubic-bezier(.25,.65,.25,1)}
+.portfolio-v15.portfolio-landings .alfa-scene-stack .alfa-cta-light {z-index:6}
+.portfolio-v15.portfolio-landings .alfa-scene-stack .alfa-option-progress {z-index:5}
+.portfolio-v15.portfolio-landings .af-live .af-calculator {display:flex;flex-direction:column;gap:17px}
+.portfolio-v15.portfolio-landings .af-live .af-payment {margin-top:auto}
+.portfolio-v15.portfolio-landings .af-live .af-calculator>.af-primary {flex:none}
+.portfolio-v15.portfolio-landings #landing-game .game-landing-preview .game-cover-wordmark {
+  position:absolute;top:50%;left:50%;width:42%;max-width:280px;height:auto;
+  transform:translate(-50%,-50%);scale:1;transition:none;box-shadow:none;border-radius:0
+}
+.portfolio-v15.portfolio-landings #landing-edo .landing-cover-edo,
+.portfolio-v15.portfolio-landings #landing-game .landing-cover-game {scale:1;transform-origin:center;transition:scale var(--p-motion)}
+@media(hover:hover) and (pointer:fine) {
+  .portfolio-v15.portfolio-landings #alfa .alfa-motion-stage:is(:hover,:focus-visible)>.alfa-scene-stack,
+  .portfolio-v15.portfolio-landings #landing-edo .landing-demo-preview:is(:hover,:focus-visible)>.landing-cover-edo,
+  .portfolio-v15.portfolio-landings #landing-game .game-landing-preview:is(:hover,:focus-visible)>.landing-cover-game {scale:var(--p-preview-zoom)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-v15.portfolio-landings .alfa-scene-stack,
+  .portfolio-v15.portfolio-landings .alfa-scene-stack>.alfa-scene-frame.is-active,
+  .portfolio-v15.portfolio-landings #landing-edo .landing-cover-edo,
+  .portfolio-v15.portfolio-landings #landing-game .landing-cover-game {transition:none}
+}
+
+/* Restore the soft object float without a hard silhouette or separate black
+   plates. The feathered motion plane includes the naturally lit source pixels;
+   a complete artboard stays beneath it throughout the dissolve. */
+.portfolio-v15.portfolio-landings .alfa-scene-frame>img {
+  position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;
+  scale:1;transform:none;transition:none
+}
+.portfolio-v15.portfolio-landings .alfa-scene-object {
+  mask-image:linear-gradient(to right,transparent 47%,#000 53%,#000 86%,transparent 94%),
+             linear-gradient(to bottom,transparent 15%,#000 23%,#000 71%,transparent 80%);
+  mask-composite:intersect;
+  -webkit-mask-image:linear-gradient(to right,transparent 47%,#000 53%,#000 86%,transparent 94%),
+                     linear-gradient(to bottom,transparent 15%,#000 23%,#000 71%,transparent 80%);
+  -webkit-mask-composite:source-in;
+  transform-origin:73% 48%
+}
+.portfolio-v15.portfolio-landings .alfa-scene-frame.is-entering>.alfa-scene-object {
+  animation:alfa-object-arrive 1.2s cubic-bezier(.2,.7,.25,1) both
+}
+@keyframes alfa-object-arrive {
+  from {transform:translate(0,2.1%) scale(.975)}
+  to {transform:translate(0,0) scale(1)}
+}
+.portfolio-v15.portfolio-landings .alfa-scene-option {
+  position:absolute;z-index:5;left:var(--option-left);top:77%;width:14%;height:17%;
+  pointer-events:none;opacity:0;transition:opacity .65s ease
+}
+.portfolio-v15.portfolio-landings .alfa-scene-option .alfa-option-border {width:100%;height:100%;display:block}
+.alfa-motion[data-property="0"] [data-alfa-scene-option="0"],
+.alfa-motion[data-property="1"] [data-alfa-scene-option="1"],
+.alfa-motion[data-property="2"] [data-alfa-scene-option="2"] {opacity:1}
+.alfa-motion.is-running .alfa-scene-option .alfa-option-spark {animation-play-state:running}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-v15.portfolio-landings .alfa-scene-frame.is-entering>.alfa-scene-object {animation:none}
+  .portfolio-v15.portfolio-landings .alfa-scene-option {transition:none}
+}
+
+/* A separate, softly blended number window uses the original digit artwork.
+   The base artboards have a feathered aperture only over the three red digits. */
+.portfolio-v15.portfolio-landings .alfa-scene-frame {
+  mask-image:radial-gradient(ellipse 4.2% 4.5% at 88.3% 23.1%,transparent 73%,#000 100%);
+  -webkit-mask-image:radial-gradient(ellipse 4.2% 4.5% at 88.3% 23.1%,transparent 73%,#000 100%)
+}
+.portfolio-v15.portfolio-landings .alfa-number-window {
+  position:absolute;z-index:5;left:85.5%;top:18.8%;width:6.6%;height:8.2%;
+  overflow:hidden;pointer-events:none;
+  mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent),
+             linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);
+  mask-composite:intersect
+}
+.portfolio-v15.portfolio-landings .alfa-scene-number {
+  position:absolute;inset:0;display:block;overflow:hidden;opacity:0;
+  transform:translateY(100%);transition:transform .72s cubic-bezier(.22,.75,.22,1),opacity .38s ease
+}
+.portfolio-v15.portfolio-landings .alfa-scene-number>img {
+  position:absolute;display:block;max-width:none;width:1515.1515%;height:1219.5122%;
+  left:-1295.4545%;top:-229.2683%;transform:none;scale:1
+}
+.portfolio-v15.portfolio-landings .alfa-scene-number.is-active {opacity:1;transform:translateY(0)}
+.portfolio-v15.portfolio-landings .alfa-scene-number.is-exiting {opacity:0;transform:translateY(-100%)}
+/* The warm rim and ambient glow breathe without tracing or clipping any object. */
+.portfolio-v15.portfolio-landings .alfa-scene-glow {
+  position:absolute;z-index:4;left:51%;top:17%;width:43%;height:58%;
+  background:radial-gradient(ellipse 39% 23% at 56% 38%,#ff3e251f 0%,#ff301323 45%,transparent 100%),
+             radial-gradient(ellipse 51% 23% at 48% 68%,#ff3b2222 0%,#e728171a 48%,transparent 100%),
+             radial-gradient(ellipse 50% 50% at 52% 47%,#f4231618 0%,#ef32160d 65%,transparent 100%);
+  mix-blend-mode:screen;pointer-events:none;opacity:.55;
+  animation:alfa-glow-breathe 3.2s ease-in-out infinite;animation-play-state:paused
+}
+.portfolio-v15.portfolio-landings .alfa-motion.is-running .alfa-scene-glow {animation-play-state:running}
+@keyframes alfa-glow-breathe {0%,100%{opacity:.28}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-v15.portfolio-landings .alfa-scene-number {transition:none}
+  .portfolio-v15.portfolio-landings .alfa-scene-glow {animation:none}
+}
+
+/* Benefit rows arrive from the right, retaining the original source artwork.
+   The edge of each region blends into its surroundings instead of forming a plate. */
+.portfolio-v15.portfolio-landings .alfa-scene-stack {clip-path:inset(.21%)}
+.portfolio-v15.portfolio-landings .alfa-scene-frame {
+  mask-image:radial-gradient(ellipse 4.2% 4.5% at 88.3% 23.1%,transparent 73%,#000 100%),
+             radial-gradient(ellipse 9.8% 5% at 88% 62%,transparent 76%,#000 100%),
+             radial-gradient(ellipse 9.8% 5% at 88% 69.6%,transparent 76%,#000 100%);
+  mask-composite:intersect;
+  -webkit-mask-image:radial-gradient(ellipse 4.2% 4.5% at 88.3% 23.1%,transparent 73%,#000 100%),
+             radial-gradient(ellipse 9.8% 5% at 88% 62%,transparent 76%,#000 100%),
+             radial-gradient(ellipse 9.8% 5% at 88% 69.6%,transparent 76%,#000 100%);
+  -webkit-mask-composite:source-in
+}
+.portfolio-v15.portfolio-landings .alfa-benefit-window {
+  position:absolute;z-index:5;left:78.8%;width:18.4%;height:10.3%;
+  overflow:hidden;pointer-events:none;
+  mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),
+             linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);
+  mask-composite:intersect
+}
+.portfolio-v15.portfolio-landings .alfa-benefit-window--1 {top:56.85%}
+.portfolio-v15.portfolio-landings .alfa-benefit-window--2 {top:64.45%}
+.portfolio-v15.portfolio-landings .alfa-scene-benefit {
+  position:absolute;inset:0;overflow:hidden;opacity:0;transform:translateX(26%);
+  transition:transform .78s cubic-bezier(.22,.75,.22,1),opacity .48s ease
+}
+.portfolio-v15.portfolio-landings .alfa-scene-benefit>img {
+  position:absolute;display:block;max-width:none;width:543.47826%;height:970.87379%;left:-428.26087%;
+  transform:none;scale:1
+}
+.portfolio-v15.portfolio-landings .alfa-benefit-window--1 .alfa-scene-benefit>img {top:-551.94175%}
+.portfolio-v15.portfolio-landings .alfa-benefit-window--2 .alfa-scene-benefit>img {top:-625.72816%}
+.portfolio-v15.portfolio-landings .alfa-scene-benefit.is-active {opacity:1;transform:translateX(0)}
+.portfolio-v15.portfolio-landings .alfa-scene-benefit.is-exiting {opacity:0;transform:translateX(14%)}
+.portfolio-v15.portfolio-landings .alfa-benefit-window--2 .alfa-scene-benefit.is-active {transition-delay:80ms}
+@media(prefers-reduced-motion:reduce) {
+  .portfolio-v15.portfolio-landings .alfa-scene-benefit {transition:none}
+}

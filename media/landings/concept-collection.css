@@ -1,0 +1,41 @@
+#concepts .concept-collection-intro{display:grid;grid-template-columns:1fr;gap:20px;padding-bottom:32px}
+#concepts .concept-collection-intro>*{grid-column:1/-1;margin:0}
+#concepts .concept-collection-intro .case-intro{display:block}
+#concepts .concept-collection-intro h1{max-width:23em;font-size:clamp(30px,3.7vw,48px);line-height:1.12;letter-spacing:-.035em;margin:0 0 24px}
+#concepts .concept-collection-intro .lede{max-width:49em;font-size:18px;line-height:28px;margin:0}
+#concepts .case-copy>.concept-entry{grid-column:1/-1;min-width:0;padding:36px 0;border-top:1px solid var(--line)}
+#concepts .case-copy>.concept-entry:first-child{padding-top:0;border-top:0}
+.concept-entry-intro h2,.concept-description h2{font-size:28px;line-height:34px;margin:10px 0 20px;letter-spacing:-.03em}
+.concept-entry-intro>p:not(.kicker){font-size:16px;line-height:25px;max-width:43em;margin:0}
+.concept-entry-intro .kicker,.concept-description .kicker{font-size:12px;line-height:18px;color:var(--muted);margin:0}
+.concept-rankings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:28px 0 40px}
+.concept-rankings>div{border-left:2px solid var(--line);padding-left:18px}
+.concept-rankings strong{display:block;font-size:42px;line-height:48px;font-weight:500;letter-spacing:-.04em}
+.concept-rankings span{display:block;font-size:14px;line-height:21px;color:var(--muted);margin-top:8px}
+.concept-solutions>.decision{margin:32px 0}
+.concept-research{margin-top:28px;min-width:0}
+.concept-research>summary{font-size:15px;line-height:22px;width:fit-content;color:var(--muted)}
+.concept-research>summary:hover{color:var(--ink)}
+#concepts .concept-research>.block{padding-top:28px}
+.concept-research>.block>h3{font-size:20px;line-height:26px;margin:0}
+.concept-research .decision h4{font-size:18px;line-height:25px;margin:0 0 12px}
+#concepts .case-copy .concept-project{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);align-items:center;gap:32px;scroll-margin-top:100px}
+#concepts .case-copy .concept-project>*{grid-column:auto;min-width:0}
+.concept-description>p:not(.kicker){font-size:16px;line-height:25px;margin:0;max-width:30em}
+#concepts .concept-project>.frame{margin:0;min-width:0}
+#concepts .concept-project>.frame figcaption{display:none}
+#concepts .case-copy>.case-pagination{grid-column:1/-1}
+.concept-product-story{display:grid;gap:18px;margin:22px 0 0;max-width:34em}
+.concept-product-story>div{min-width:0}
+.concept-product-story dt{font-size:12px;line-height:18px;font-weight:500;color:var(--muted);margin:0 0 4px}
+.concept-product-story dd{font-size:14px;line-height:22px;font-weight:400;color:var(--ink);margin:0}
+#concepts .decision .concept-product-story{margin-top:18px}
+#concepts .orbit-description .concept-product-story{margin-top:22px}
+@media(max-width:760px){
+ #concepts .concept-collection-intro{padding-top:80px}
+ #concepts .concept-collection-intro h1{font-size:32px;line-height:37px}
+ #concepts .concept-collection-intro .lede{font-size:16px;line-height:25px}
+ #concepts .case-copy .concept-project{grid-template-columns:1fr;gap:24px}
+ .concept-rankings{gap:18px}.concept-rankings strong{font-size:32px;line-height:38px}
+ .concept-rankings span{font-size:12px;line-height:18px}
+}

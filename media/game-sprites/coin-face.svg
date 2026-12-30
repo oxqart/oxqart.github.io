@@ -1,0 +1,15 @@
+<svg width="8" height="9" viewBox="0 0 8 9" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.999512" y="1" width="6.0004" height="7" fill="#FF89C4"/>
+<path d="M6 9H2V8H6V9ZM2 8H1V7H2V8ZM7.00098 2H8V7H7.00098V8H6.00098V7H7V2H6.00098V1H7.00098V2ZM1 7H0V2H1V7ZM2 2H1V1H2V2ZM6 1H2V0H6V1Z" fill="#FF0080"/>
+<rect x="2" y="1" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="0.999512" y="2" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="2" y="2" width="0.750049" height="1" fill="#FFB5DA"/>
+<rect x="0.999512" y="3" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="0.999512" y="4" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="0.999512" y="5" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="0.999512" y="6" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="3" y="1" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="4.00049" y="1" width="1.00007" height="1" fill="#FFB5DA"/>
+<rect x="5" y="1" width="1.00007" height="1" fill="#FFB5DA"/>
+<path d="M3.5752 6.43945H2.78809V3.28809H2V2.5H3.5752V4.0752H4.36328V4.86328H3.5752V6.43945ZM5.93945 6.43945H5.15234V5.65137H5.93945V6.43945ZM5.15234 5.65137H4.36426V4.86328H5.15234V5.65137ZM5.15234 4.07617H4.36426V3.28809H5.15234V4.07617ZM5.93945 3.28809H5.15234V2.5H5.93945V3.28809Z" fill="#FF0080"/>
+</svg>
